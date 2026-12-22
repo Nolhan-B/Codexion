@@ -1,0 +1,33 @@
+{
+  "section": "42",
+  "title": "Codexion",
+  "featured": false,
+  "period": "2026-02/2026-03",
+  "stack": [
+    "C",
+    "pthreads"
+  ],
+  "tags": [
+    "systemes"
+  ],
+  "fr": {
+    "context": "42",
+    "tagline": "Le problème des philosophes, version développeurs et clés USB.",
+    "description": "Simulation multithreadée sans interblocage ni famine : des développeurs se partagent des ressources limitées pour compiler.",
+    "highlights": [
+      "POSIX threads et mutex",
+      "Ordonnancement FIFO et EDF",
+      "Détection de famine et logs thread-safe"
+    ]
+  },
+  "en": {
+    "context": "42",
+    "tagline": "The dining philosophers problem, with developers and USB keys.",
+    "description": "A multithreaded simulation with no deadlock or starvation: developers share limited resources to compile.",
+    "highlights": [
+      "POSIX threads and mutexes",
+      "FIFO and EDF scheduling",
+      "Starvation detection and thread-safe logs"
+    ]
+  }
+}
